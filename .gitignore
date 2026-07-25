@@ -1,0 +1,10 @@
+.env
+
+# Local test images / sample data - may contain real patient PII, never commit.
+*.jpg
+*.jpeg
+*.png
+*.csv
+
+# Decorative UI asset, not patient data.
+!/background.jpg
